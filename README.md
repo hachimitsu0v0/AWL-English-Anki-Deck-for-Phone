@@ -21,6 +21,11 @@
 - 正向：英文单词 → 中文释义和例句
 - 反向：中文释义 → 英文单词和例句
 
+图片展示
+<img width="1216" height="2640" alt="Screenshot_2026-11-27-21-36-13-18_a9eef3a2a561b80d5c76daebd0f9a14c" src="https://github.com/user-attachments/assets/0fa24490-1309-435d-8000-17ce143bb30b" />
+<img width="1216" height="2640" alt="Screenshot_2026-11-27-21-36-16-63_a9eef3a2a561b80d5c76daebd0f9a14c" src="https://github.com/user-attachments/assets/3f6c7917-38f1-4f34-a0d7-6a5c49ec21a0" />
+<img width="1216" height="1860" alt="IMG_20261127_215345" src="https://github.com/user-attachments/assets/812520a5-53de-4077-8d36-937ee782b7ec" />
+
 
 
 ## 版权说明
