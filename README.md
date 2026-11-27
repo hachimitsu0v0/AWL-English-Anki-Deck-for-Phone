@@ -1,5 +1,6 @@
 
 基于 Academic Word List 制作的手机端 Anki 词汇卡。
+请下载apkg文件！！！！！
 
 - 10 个 Sublist
 - 共 570 个单词
